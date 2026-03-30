@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Pear Media AI Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Pear Media AI Tool</h1>
+
+  <!-- TEXT TO IMAGE -->
+  <h2>Text to Image</h2>
+
+  <textarea id="textInput" rows="5" cols="40" placeholder="Enter your prompt here..."></textarea>
+  <br><br>
+
+  <button onclick="enhanceText()">Enhance Text</button>
+  <br><br>
+
+  <button onclick="generateImage()">Generate Image</button>
+
+  <!-- OUTPUT -->
+  <p><b>Enhanced Text:</b></p>
+  <p id="enhancedText"></p>
+
+  <p><b>Generated Image:</b></p>
+  <img id="outputImage" width="300"/>
+
+  <hr>
+
+  <!-- IMAGE UPLOAD -->
+  <h2>Image Upload</h2>
+
+  <input type="file" id="imageInput" />
+  <br><br>
+
+  <button onclick="analyzeImage()">Analyze</button>
+  <br><br>
+
+  <button onclick="generateVariation()">Generate Variation</button>
+
+  <!-- OUTPUT -->
+  <p><b>Image Analysis:</b></p>
+  <p id="imageAnalysis"></p>
+
+  <p><b>Variation Image:</b></p>
+  <img id="variationImage" width="300"/>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>

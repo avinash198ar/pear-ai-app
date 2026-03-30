@@ -1,0 +1,12 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+textarea {
+  width: 300px;
+  height: 100px;
+}
+img {
+  width: 300px;
+  margin-top: 10px;
+}
